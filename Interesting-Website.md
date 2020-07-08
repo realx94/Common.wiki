@@ -1,0 +1,1 @@
+* https://netcore.vn/
